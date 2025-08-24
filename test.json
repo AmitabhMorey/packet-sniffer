@@ -1,0 +1,92 @@
+{
+  "timestamp": "2025-08-25T00:54:30.841057+05:30",
+  "duration": "174.384709ms",
+  "packet_count": 2,
+  "statistics": {
+    "start_time": "2025-08-25T00:54:30.666365+05:30",
+    "end_time": "2025-08-25T00:54:30.809055+05:30",
+    "total_packets": 2,
+    "total_bytes": 638,
+    "protocol_counts": {
+      "TCP": 2
+    },
+    "host_counts": {
+      "192.168.1.5": 1,
+      "2401:4900:88b2:f290:f508:ee54:97d6:6013": 1,
+      "2600:1f18:24e6:b900:2d16:a724:7ca3:5c63": 1,
+      "35.223.238.178": 1
+    },
+    "port_counts": {
+      "443": 2,
+      "53206": 1,
+      "53212": 1
+    },
+    "top_hosts": [
+      {
+        "host": "192.168.1.5",
+        "packet_count": 1,
+        "byte_count": 0
+      },
+      {
+        "host": "35.223.238.178",
+        "packet_count": 1,
+        "byte_count": 0
+      },
+      {
+        "host": "2600:1f18:24e6:b900:2d16:a724:7ca3:5c63",
+        "packet_count": 1,
+        "byte_count": 0
+      },
+      {
+        "host": "2401:4900:88b2:f290:f508:ee54:97d6:6013",
+        "packet_count": 1,
+        "byte_count": 0
+      }
+    ],
+    "top_ports": [
+      {
+        "port": 443,
+        "packet_count": 2,
+        "service": "HTTPS"
+      },
+      {
+        "port": 53206,
+        "packet_count": 1,
+        "service": "Unknown"
+      },
+      {
+        "port": 53212,
+        "packet_count": 1,
+        "service": "Unknown"
+      }
+    ],
+    "http_requests": [],
+    "dns_queries": [],
+    "packets_per_second": [],
+    "connections": {
+      "192.168.1.5:53212-35.223.238.178:443-TCP": {
+        "src_ip": "192.168.1.5",
+        "dst_ip": "35.223.238.178",
+        "src_port": 53212,
+        "dst_port": 443,
+        "protocol": "TCP",
+        "start_time": "2025-08-25T00:54:30.80268+05:30",
+        "last_seen": "2025-08-25T00:54:30.80268+05:30",
+        "packet_count": 1,
+        "byte_count": 78
+      },
+      "2401:4900:88b2:f290:f508:ee54:97d6:6013:53206-2600:1f18:24e6:b900:2d16:a724:7ca3:5c63:443-TCP": {
+        "src_ip": "2600:1f18:24e6:b900:2d16:a724:7ca3:5c63",
+        "dst_ip": "2401:4900:88b2:f290:f508:ee54:97d6:6013",
+        "src_port": 443,
+        "dst_port": 53206,
+        "protocol": "TCP",
+        "start_time": "2025-08-25T00:54:30.809055+05:30",
+        "last_seen": "2025-08-25T00:54:30.809055+05:30",
+        "packet_count": 1,
+        "byte_count": 560
+      }
+    }
+  },
+  "security_alerts": []
+}
